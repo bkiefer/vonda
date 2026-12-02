@@ -17,7 +17,7 @@
 
   <properties>
     <logback.version>1.6.1</logback.version>
-    <google-java-format.version>1.36.1</google-java-format.version>
+    <google-java-format.version>2.0.0</google-java-format.version>
   </properties>
 
   <dependencies>
@@ -36,7 +36,7 @@
     <dependency>
       <groupId>de.dfki.mlt</groupId>
       <artifactId>dataviz</artifactId>
-      <version>[0.1.5,)</version>
+      <version>[0.1.8,0.2.0)</version>
     </dependency>
 
     <dependency>
